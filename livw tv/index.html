@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BD_Live_TV</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="hero">
+    Welcome to BD_Live_TV!
+    </div>
+
+
+    <div class="scrolling-banner">
+    <span>
+  🔴 Live Now: Welcome to BD_Live_TV — Streaming Entertainment 24/7!
+</span>
+</div>
+
+<style>
+   .scrolling-banner {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      background-color: rgba(0, 0, 0, 0.9);
+      color: #00ffcc;
+      font-size: 1.2rem;
+      white-space: nowrap;
+      overflow: hidden;
+      z-index: 999;
+    }
+
+    .scrolling-banner span {
+      display: inline-block;
+      padding-left: 100%;
+      animation: scroll-left 20s linear infinite;
+    }
+
+    @keyframes scroll-left {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-100%); }
+    }
+</style>
+
+
+</body>
+</html>
